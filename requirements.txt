@@ -1,0 +1,17 @@
+
+streamlit
+numpy
+opencv-python-headless
+pandas
+pdfplumber
+Pillow
+PyMuPDF
+python-docx
+python-pptx
+requests
+streamlit-sortables
+pytesseract
+python-dotenv
+pdf2image
+easyocr
+psycopg2-binary
